@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const typingText = document.getElementById("typing-text");
     const roles = [
         "PhD Research Scholar | IIT Delhi",
-        "Computer Science & Engineering",
+        "Computer Science & Engineering | IIT Delhi",
         "Algorithms | Fault-Tolerant Graphs"
     ];
 
