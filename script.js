@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const roles = [
         "PhD Research Scholar | IIT Delhi",
         "Computer Science & Engineering | IIT Delhi",
-        "Algorithms | Fault-Tolerant Graphs"
+        "Algorithms | Fault-Tolerant Graphs | Keerti Choudhary"
     ];
 
     let roleIndex = 0;
